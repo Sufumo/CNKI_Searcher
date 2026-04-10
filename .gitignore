@@ -1,0 +1,7 @@
+.venv
+log
+downloads
+.vscode
+data/login_info.json
+data/User Data
+data/config.json

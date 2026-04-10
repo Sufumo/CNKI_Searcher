@@ -1,0 +1,6 @@
+playwright>=1.40.0
+playwright-stealth>=2.0.0
+aiohttp>=3.9.0
+
+# CAJ 转 PDF：pip install "git+https://github.com/caj2pdf/caj2pdf.git"
+# Markdown：在项目根目录 python -m venv .venv && .venv\\Scripts\\pip install docling

@@ -1,0 +1,11 @@
+{
+  "browser_user_data_folder": "C:\\Users\\你的用户名\\AppData\\Local\\Google\\Chrome\\User Data",
+  "browser_user_data_use_copy": true,
+  "chrome_profile_directory": "Default",
+  "ignore_https_errors": true,
+  "default_port": 8787,
+  "viewport_width": 1080,
+  "viewport_height": 640,
+  "window_width": 1100,
+  "window_height": 780
+}
